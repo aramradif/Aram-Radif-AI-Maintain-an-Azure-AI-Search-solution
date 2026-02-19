@@ -157,7 +157,7 @@ Debug Workflow
 3.	Choose document
 4.	Inspect skill graph
 ________________________________________
-Example Issue
+Issues
 Error:
 Invalid language code ‘(Unknown)’
 Root Cause:
@@ -192,7 +192,7 @@ ________________________________________
 •	Debug skillset pipelines
 •	Design high availability architecture
 ________________________________________
-Sample Operational Metrics
+Operational Metrics
 Metric	Result
 Avg Search Latency	21 ms
 Query Throughput	1,200 QPM
@@ -243,7 +243,7 @@ See /kusto folder
 - Enrichment caching
 - Regional consolidation
 ________________________________________
- AI Engineer
+ AI Engineer Work
 •	Designed and maintained a production-grade Azure AI Search architecture with 99.9% SLA, implemented document-level RBAC filtering, optimized replica/partition scaling, reduced query latency to 21ms, achieved <1% throttling, and implemented Log Analytics monitoring with custom KQL dashboards.
 ________________________________________
 Summary
